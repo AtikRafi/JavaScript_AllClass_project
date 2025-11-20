@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CSS Backgrounds</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .class7container {
+      width: 100%;
+      height: 100%;
+      background-color: #78B9B5;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+      gap: 24px;
+    }
+
+    .class7title {
+      font-size: 36px;
+      font-weight: bold;
+      color: #222;
+    }
+
+    .class7text {
+      font-size: 18px;
+      color: #444;
+      text-align: center;
+      max-width: 720px;
+      line-height: 1.6;
+    }
+
+    .class7section {
+      background-color: #e8f0ff;
+      border-left: 5px solid #2563eb;
+      padding: 20px;
+      border-radius: 8px;
+      width: 100%;
+      max-width: 720px;
+    }
+
+    .class7element-title {
+      font-weight: bold;
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+
+    .class7code {
+      font-family: Consolas, monospace;
+      background-color: #f4f8ff;
+      padding: 12px 15px;
+      border-radius: 6px;
+      display: block;
+      white-space: pre-wrap;
+      margin-top: 10px;
+    }
+
+    .class7bg-box {
+      margin-top: 16px;
+      border-radius: 8px;
+      padding: 30px;
+      color: white;
+      font-weight: bold;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    .class7bg-color {
+      background-color: #3b82f6;
+    }
+
+    .class7bg-gradient {
+      background: linear-gradient(135deg, #f97316, #facc15);
+      color: #333;
+    }
+
+    .class7bg-image {
+      background-image: url('https://via.placeholder.com/720x150');
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      color: white;
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+    }
+
+    .class7bg-multiple {
+      background:
+        linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+        url('https://via.placeholder.com/720x150');
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      height: 150px;
+      border-radius: 8px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+  </style>
+</head>
+
+
+<div class="class7container">
+
+  <div class="class7title">CSS Background Properties</div>
+
+  <div class="class7text">
+    CSS backgrounds let you add colors, gradients, and images to elements to enhance your web page design.
+  </div>
+
+  <div class="class7section">
+    <div class="class7element-title">Background Color</div>
+    <div class="class7code">
+background-color: #3b82f6;
+    </div>
+    <div class="class7bg-box class7bg-color">
+      This box has a blue background color.
+    </div>
+  </div>
+
+  <div class="class7section">
+    <div class="class7element-title">Background Gradient</div>
+    <div class="class7code">
+background: linear-gradient(135deg, #f97316, #facc15);
+    </div>
+    <div class="class7bg-box class7bg-gradient">
+      This box uses a diagonal orange-yellow gradient background.
+    </div>
+  </div>
+
+  <div class="class7section">
+    <div class="class7element-title">Background Image</div>
+    <div class="class7code">
+background-image: url('https://via.placeholder.com/720x150');<br>
+background-repeat: no-repeat;<br>
+background-position: center;<br>
+background-size: cover;
+    </div>
+    <div class="class7bg-image">
+      This box has a centered background image.
+    </div>
+  </div>
+
+  <div class="class7section">
+    <div class="class7element-title">Multiple Backgrounds</div>
+    <div class="class7code">
+background:<br>
+  linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),<br>
+  url('https://via.placeholder.com/720x150');<br>
+background-repeat: no-repeat;<br>
+background-position: center;<br>
+background-size: cover;
+    </div>
+    <div class="class7bg-multiple">
+      Gradient overlay on background image
+    </div>
+  </div>
+
+</div>
+</html>

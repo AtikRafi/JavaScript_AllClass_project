@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Errors and Testing</title>
+</head>
+<body>
+  <h1>JavaScript Errors & Testing - Open Console</h1>
+
+  <script>
+    // Function that may throw an error
+    function divide(a, b) {
+      if (b === 0) {
+        throw new Error("Cannot divide by zero");
+      }
+      return a / b;
+    }
+
+    console.log("=== Error Handling Example ===");
+    try {
+      const result = divide(10, 2);
+      console.log("10 / 2 =", result);
+
+      const errorResult = divide(5, 0); // This will throw
+      console.log("5 / 0 =", errorResult);
+    } catch (err) {
+      console.error("Caught an error:", err.message);
+    } finally {
+      console.log("Finally block always runs.");
+    }
+
+    // Custom error class
+    class ValidationError extends Error {
+      constructor(message) {
+        super(message);
+        this.name = "ValidationError";
+      }
+    }
+
+    function checkAge(age) {
+      if (age < 0 || age > 120) {
+        throw new ValidationError("Invalid age value.");
+      }
+      return true;
+    }
+
+    try {
+      checkAge(-5);
+    } catch (e) {
+      if (e instanceof ValidationError) {
+        console.warn("Validation Warning:", e.message);
+      } else {
+        console.error("Unexpected Error:", e);
+      }
+    }
+
+    // Simple Testing
+    console.log("\n=== Testing with console.assert() ===");
+
+    function add(x, y) {
+      return x + y;
+    }
+
+    console.assert(add(2, 3) === 5, "Test 1 Failed: 2 + 3 should be 5");
+    console.assert(add(0, 0) === 0, "Test 2 Failed: 0 + 0 should be 0");
+    console.assert(add(-1, 1) === 0, "Test 3 Failed: -1 + 1 should be 0");
+    console.assert(add(2, 2) === 5, "Test 4 Failed: 2 + 2 should be 4 (this will fail)");
+
+    console.log("Testing completed.");
+  </script>
+</body>
+</html>

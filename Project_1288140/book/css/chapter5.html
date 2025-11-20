@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CSS Animations</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .class10container {
+      width: 100%;
+      height: 100%;
+      background-color: #78B9B5;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+      gap: 24px;
+    }
+
+    .class10title {
+      font-size: 36px;
+      font-weight: bold;
+      color: #222;
+    }
+
+    .class10text {
+      font-size: 18px;
+      color: #444;
+      text-align: center;
+      max-width: 720px;
+      line-height: 1.6;
+    }
+
+    .class10section {
+      background-color: #fff8dc;
+      border-left: 5px solid #d97706;
+      padding: 20px;
+      border-radius: 8px;
+      width: 100%;
+      max-width: 720px;
+    }
+
+    .class10element-title {
+      font-weight: bold;
+      color: #d97706;
+      margin-bottom: 10px;
+    }
+
+    .class10code {
+      font-family: Consolas, monospace;
+      background-color: #fef3c7;
+      padding: 12px 15px;
+      border-radius: 6px;
+      display: block;
+      white-space: pre-wrap;
+      margin-top: 10px;
+    }
+
+    .class10box {
+      width: 100px;
+      height: 100px;
+      background-color: #f59e0b;
+      border-radius: 50%;
+      margin-top: 20px;
+      animation: class10bounce 2s infinite ease-in-out;
+    }
+
+    @keyframes class10bounce {
+      0%   { transform: translateY(0); }
+      50%  { transform: translateY(-60px); }
+      100% { transform: translateY(0); }
+    }
+
+    .class10note {
+      font-size: 14px;
+      color: #555;
+      margin-top: 10px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<!-- No body tag -->
+<div class="class10container">
+
+  <div class="class10title">CSS Animations</div>
+
+  <div class="class10text">
+    CSS animations allow elements to change appearance over time using keyframes — no JavaScript needed.
+  </div>
+
+  <div class="class10section">
+    <div class="class10element-title">Bounce Animation Example</div>
+    <div class="class10code">
+@keyframes class10bounce {<br>
+ 0%  { transform: translateY(0); }<br>
+ 50% { transform: translateY(-60px); }<br>
+ 100% { transform: translateY(0); }<br>
+}<br><br>
+.class10box {<br>
+ animation: class10bounce 2s infinite ease-in-out;<br>
+}
+    </div>
+    <div class="class10box"></div>
+    <div class="class10note">This circle uses a bouncing animation loop.</div>
+  </div>
+
+</div>
+</html>

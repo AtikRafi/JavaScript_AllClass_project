@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Objects and Classes</title>
+</head>
+<body>
+  <h1>JavaScript Objects & Classes - See Console</h1>
+
+  <script>
+    // --- JavaScript Object ---
+    const person = {
+      firstName: "John",
+      lastName: "Doe",
+      age: 30,
+      fullName: function() {
+        return this.firstName + " " + this.lastName;
+      }
+    };
+
+    console.log("JavaScript Object:");
+    console.log("First Name:", person.firstName);
+    console.log("Full Name:", person.fullName());
+    console.log("Age:", person.age);
+
+    // Modifying object
+    person.age = 31;
+    console.log("Updated Age:", person.age);
+
+    // Adding new property
+    person.country = "USA";
+    console.log("Country:", person.country);
+
+    // --- JavaScript Class ---
+    class Animal {
+      constructor(name, sound) {
+        this.name = name;
+        this.sound = sound;
+      }
+
+      speak() {
+        return `${this.name} says ${this.sound}`;
+      }
+    }
+
+    const dog = new Animal("Dog", "Woof");
+    const cat = new Animal("Cat", "Meow");
+
+    console.log("\nJavaScript Class:");
+    console.log(dog.speak());
+    console.log(cat.speak());
+
+    // Extending class
+    class Bird extends Animal {
+      fly() {
+        return `${this.name} is flying!`;
+      }
+    }
+
+    const parrot = new Bird("Parrot", "Squawk");
+    console.log(parrot.speak());
+    console.log(parrot.fly());
+  </script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CSS Colors</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .class6container {
+      width: 100%;
+      height: 100%;
+      background-color: #78B9B5;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+      gap: 24px;
+    }
+
+    .class6title {
+      font-size: 36px;
+      font-weight: bold;
+      color: #222;
+    }
+
+    .class6text {
+      font-size: 18px;
+      color: #444;
+      text-align: center;
+      max-width: 720px;
+      line-height: 1.6;
+    }
+
+    .class6section {
+      background-color: #f0f8ff;
+      border-left: 5px solid #007acc;
+      padding: 20px;
+      border-radius: 8px;
+      width: 100%;
+      max-width: 720px;
+    }
+
+    .class6element-title {
+      font-weight: bold;
+      color: #007acc;
+      margin-bottom: 10px;
+    }
+
+    .class6code {
+      font-family: Consolas, monospace;
+      background-color: #f4f4f4;
+      padding: 12px 15px;
+      border-radius: 6px;
+      white-space: pre-wrap;
+      display: block;
+      margin-top: 10px;
+    }
+
+    .class6color-boxes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .class6color-box {
+      width: 100px;
+      height: 100px;
+      border-radius: 8px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .class6red { background-color: red; }
+    .class6green { background-color: green; }
+    .class6blue { background-color: blue; }
+    .class6hex { background-color: #ff5733; }
+    .class6rgb { background-color: rgb(60, 179, 113); }
+    .class6rgba { background-color: rgba(0, 0, 0, 0.6); }
+  </style>
+</head>
+
+
+<div class="class6container">
+
+  <div class="class6title">CSS Colors</div>
+
+  <div class="class6text">
+    CSS allows you to apply colors to text, backgrounds, borders, and more using names, HEX codes, RGB, RGBA, and HSL values.
+  </div>
+
+  <div class="class6section">
+    <div class="class6element-title">Color Formats in CSS</div>
+    <div class="class6code">
+/* Named colors */<br>
+color: red;<br><br>
+/* HEX */<br>
+background-color: #ff5733;<br><br>
+/* RGB */<br>
+color: rgb(0, 255, 0);<br><br>
+/* RGBA */<br>
+background-color: rgba(0, 0, 0, 0.5);
+    </div>
+
+    <div class="class6color-boxes">
+      <div class="class6color-box class6red">red</div>
+      <div class="class6color-box class6green">green</div>
+      <div class="class6color-box class6blue">blue</div>
+      <div class="class6color-box class6hex">#ff5733</div>
+      <div class="class6color-box class6rgb">rgb</div>
+      <div class="class6color-box class6rgba">rgba</div>
+    </div>
+  </div>
+
+  <div class="class6text">
+    Using colors properly improves accessibility, design clarity, and user experience.
+  </div>
+
+</div>
+</html>

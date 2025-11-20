@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Arrays - Console Output</title>
+</head>
+<body>
+  <h1>Open the Console to See the JavaScript Array Demo</h1>
+
+  <script>
+    // Create an array
+    const fruits = ["Apple", "Banana", "Cherry"];
+    console.log("Initial array:", fruits);
+
+    // Access elements
+    console.log("First fruit:", fruits[0]);
+
+    // Add an element
+    fruits.push("Orange");
+    console.log("After push:", fruits);
+
+    // Remove last element
+    fruits.pop();
+    console.log("After pop:", fruits);
+
+    // Length of array
+    console.log("Length:", fruits.length);
+
+    // Loop through array
+    console.log("Looping through array:");
+    for (let i = 0; i < fruits.length; i++) {
+      console.log("-", fruits[i]);
+    }
+
+    // Using map to convert to uppercase
+    const upperFruits = fruits.map(fruit => fruit.toUpperCase());
+    console.log("Uppercase fruits (map):", upperFruits);
+
+    // Filter example
+    const filtered = fruits.filter(fruit => fruit.startsWith("B"));
+    console.log("Fruits starting with 'B' (filter):", filtered);
+  </script>
+</body>
+</html>

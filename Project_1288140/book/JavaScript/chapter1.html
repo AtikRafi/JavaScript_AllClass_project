@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Data Types</title>
+</head>
+<body>
+  <h1>Open Console to See JavaScript Data Types</h1>
+
+  <script>
+    // Primitive Data Types
+    let stringType = "Hello, world!";
+    let numberType = 42;
+    let booleanType = true;
+    let undefinedType;
+    let nullType = null;
+    let bigIntType = 1234567890123456789012345678901234567890n;
+    let symbolType = Symbol("sym");
+
+    // Non-Primitive Data Types (Objects)
+    let objectType = { name: "John", age: 30 };
+    let arrayType = [1, 2, 3, 4];
+    let functionType = function() { return "I'm a function"; };
+
+    console.log("🔷 String:", stringType, "—", typeof stringType);
+    console.log("🔷 Number:", numberType, "—", typeof numberType);
+    console.log("🔷 Boolean:", booleanType, "—", typeof booleanType);
+    console.log("🔷 Undefined:", undefinedType, "—", typeof undefinedType);
+    console.log("🔷 Null:", nullType, "—", typeof nullType);  // special case
+    console.log("🔷 BigInt:", bigIntType, "—", typeof bigIntType);
+    console.log("🔷 Symbol:", symbolType, "—", typeof symbolType);
+
+    console.log("🔶 Object:", objectType, "—", typeof objectType);
+    console.log("🔶 Array:", arrayType, "—", typeof arrayType); // typeof is 'object'
+    console.log("🔶 Function:", functionType, "—", typeof functionType);
+  </script>
+</body>
+</html>

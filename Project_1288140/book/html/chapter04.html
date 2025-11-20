@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML Styles</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .class4container {
+      width: 100%;
+      height: 100%;
+      background-color: #78B9B5;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+      gap: 24px;
+    }
+
+    .class4title {
+      font-size: 36px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .class4text {
+      font-size: 18px;
+      color: #444;
+      text-align: center;
+      max-width: 720px;
+      line-height: 1.6;
+    }
+
+    .class4section {
+      background-color: #f3f9ff;
+      border-left: 5px solid #007acc;
+      padding: 20px;
+      border-radius: 8px;
+      width: 100%;
+      max-width: 720px;
+    }
+
+    .class4element-title {
+      font-weight: bold;
+      color: #007acc;
+      margin-bottom: 10px;
+    }
+
+    .class4code {
+      font-family: Consolas, monospace;
+      background-color: #f9f9f9;
+      padding: 12px 15px;
+      border-radius: 6px;
+      display: block;
+      white-space: pre-wrap;
+      margin-top: 10px;
+    }
+
+    .class4styled-box {
+      padding: 20px;
+      background-color: #fff5e6;
+      border: 1px solid #ffcc80;
+      border-radius: 6px;
+      color: #cc6600;
+      font-size: 18px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+
+
+<div class="class4container">
+
+  <div class="class4title">HTML Styles</div>
+
+  <div class="class4text">
+    HTML allows you to style elements using the <code>style</code> attribute or by linking to CSS. But using a separate stylesheet (like this) is the cleanest and most powerful way.
+  </div>
+
+  <div class="class4section">
+    <div class="class4element-title">Inline Style Example</div>
+    <div class="class4code">
+&lt;p style="color: red; font-weight: bold;"&gt;This is styled text.&lt;/p&gt;
+    </div>
+    <div class="class4styled-box" style="font-weight: bold; color: red;">This text is styled using inline CSS.</div>
+  </div>
+
+  <div class="class4section">
+    <div class="class4element-title">Internal Stylesheet

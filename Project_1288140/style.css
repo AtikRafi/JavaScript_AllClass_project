@@ -1,0 +1,211 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #fafafa;
+  color: #222;
+  overflow: hidden;
+}
+
+.header {
+  height: 10%;
+  background-color: #320A6B;
+  padding: 15px 20px;
+  text-align: center;
+  color: white;
+  font-weight: 700;
+  font-size: 28px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, .3);
+  
+}
+
+.footer {
+  height: 5%;
+  width: 100%;
+  background-color: #320A6B;
+  text-align: center;
+  padding: 12px 20px;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  position: absolute;
+  bottom: 0;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, .3);
+  
+}
+
+.container {
+  display: flex;
+  height: 85%;
+  background: white;
+  overflow: hidden;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, .3);
+}
+
+.side {
+  flex-basis: 300px;
+  background: #065084;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 20px;
+}
+
+.lesson_btn {
+  display:flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  
+}
+
+.btn {
+  flex:2;
+  margin: 5px;
+  padding: 12px 24px;
+  background-color: #131D4F;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  /* transition: background-color 0.3s ease; */
+  box-shadow: 10px 5px 5px rgba(0, 0, 0, .3);
+
+}
+
+.btn.active{
+  
+  background-color: #254D70;
+}
+.btn:hover {
+  background-color: #954C2E;
+  box-shadow: 2px 2px 5px #EFE4D2;
+}
+
+/* Chapter list nav */
+nav {
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+#chapter-list{
+  list-style: none;
+  padding-right: 5px;
+}
+
+#chapter-list li {
+  margin-bottom: 12px;
+}
+
+#chapter-list button {
+  width: 100%;
+  padding: 12px 16px;
+  background: #090040;
+  border: none;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 15px;
+  color: #78B9B5;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+    box-shadow: 10px 5px 5px rgba(0, 0, 0, .3);
+
+}
+
+#chapter-list button.active{
+  background-color: #0F828C;
+
+}
+#chapter-list button:hover {
+  background-color: #065084;
+  box-shadow: 2px 2px 5px #fc894d;
+}
+
+
+.content {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 25px 20px;
+  background: #0F828C;
+}
+
+.content h2 {
+  color: #f4f4f4;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.content h3 {
+  color: #d8eceb;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+#chapter-content {
+  font-size: 18px;
+  line-height: 1.6;
+ 
+  width: 70%;
+  display: flex;
+  justify-self: center;
+  border-radius: 15px;
+}
+
+
+/* Responsive */
+@media (max-width: 950px) {
+  .container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .sidebar {
+    flex-basis: auto;
+    width: 100vw;
+    padding: 15px 20px;
+    order: 2;
+    max-height: 200px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+  }
+
+  .lesson-btn {
+    flex-direction: row;
+    justify-content: flex-start;
+    margin-bottom: 12px;
+  }
+
+  #chapter-list {
+    display: flex;
+  }
+
+  #chapter-list li {
+    margin-right: 10px;
+    margin-bottom: 0;
+  }
+
+  .content {
+    order: 1;
+    padding: 25px 20px;
+    max-width: 100vw;
+  }
+
+  #chapter-content {
+    max-width: 100%;
+  }
+}
+
+
+
+
